@@ -14,6 +14,9 @@ at info@; the test record was then deleted from the `inquiries` store, and its v
 - Netlify site: `beamish-baklava-7f1b21` (both folders link to the same site ID)
 
 **Deploys since go-live**
+- **26 Dec 2026**, deploy `6b2f04e2c4f318d12e81011e`, commit `8c8951f`: "26 years" sitewide in
+  place of "25+" / "over 25", and a new top-level nav item "About Reena" (`reena-kaur.html`).
+  No function changes. Checked live on every public page, the 404 page and `llms.txt`.
 - **5 Nov 2026**, deploy `6aec945ac30def80cb495235`, commit `ba0621b`: "Website by Builds by
   Leo" footer credit (followed link to buildsbyleo.com) on all 22 public pages. No function
   changes. Checked live on `/`, `/services.html`, `/blog/`, the wedding hub and the 404 page.
