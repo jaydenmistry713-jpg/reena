@@ -465,5 +465,5 @@ Found by inspecting this site specifically; not in `seo-changes.txt`:
       new **"About Reena Kaur"** footer link on every public page, `llms.txt`, and both
       sitemaps.
     - Left out on purpose: no press list, named venues or TV channels beyond what she
-      supplied. Open questions (25 vs 26 years, streaming links) are in
+      supplied. Open questions (streaming links; years settled as 26 on 25 Dec) are in
       `SEO-README.md` §5.

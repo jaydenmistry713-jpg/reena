@@ -419,7 +419,8 @@ Restructured on 18 Sep because it read as location keyword coverage. Rules:
 
 Reena's entity page, written from a biography she supplied. It uses the article layout
 below (sticky rail, 704px measure), with the breadcrumb **Home / Meet the Team / Reena
-Kaur**. The nav keeps "Meet the Team" active.
+Kaur**. Since 25 Dec it has its own top-level nav item, **"About Reena"**, just before
+"Meet the Team", on every page. A new page needs it too.
 
 - **Two voices, in this order.** First a third-person `.standfirst-note` (the entity
   definition, echoing the homepage's "Meet Reena Kaur" band) and an "At a glance"
@@ -429,8 +430,8 @@ Kaur**. The nav keeps "Meet the Team" active.
   Change both together.
 - **It is now the `Person` entity's `url`** (`#reena-kaur`) on this page, `index.html`
   and `team.html`. The page declares a `ProfilePage` with that `Person` as `mainEntity`.
-- **Years: "more than 25"**, like the rest of the site, although her own text says 26.
-  That is an open question for Reena (`SEO-README.md` §5). Change it sitewide or not at all.
+- **Years: "26 years"** everywhere (25 Dec, Reena), replacing "25+", "over 25" and "more than 25".
+  Use the plain figure, with no "over" or "+". It covers every footer, the schema, meta descriptions and `llms.txt`.
 - **Only facts she gave.** Her grandad's dholki, the mandir and bhajans, Mary Kay and
   bridal make-up, a first concert of 10,000+, a largest audience of 50,000+, releases on
   streaming platforms, TV appearances (unnamed), single motherhood, a letter from the

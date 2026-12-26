@@ -318,6 +318,16 @@ body { padding-top: 88px; }
 
 .nav-link::after { background: var(--color-primary); height: 2px; }
 
+/* Eight items since "About Reena" was added (25 Dec). Just above the mobile
+   breakpoint they wrapped onto two lines, which made the bar taller than the
+   88px the body reserves. Tighter gaps keep them on one line. */
+@media (min-width: 1025px) and (max-width: 1140px) {
+    .nav-menu { gap: 1.25rem; }
+    .nav-cta { margin-left: 0; }
+    .nav-link,
+    .nav-cta .btn { white-space: nowrap; }
+}
+
 .nav-dropdown { border-radius: 10px; }
 
 .nav-dropdown-item {

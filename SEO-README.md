@@ -398,10 +398,7 @@ Remove it before go-live if the review is done (§1, step 2b).
   cancellation terms, named venues, signature songs. Service pages are honest without
   these but describe process where they could state specifics.
 - Privacy policy: data retention period, and whether the business is ICO-registered.
-- **25 or 26 years?** Reena's own biography (23 Sep) says "more than 26 years". Every
-  page, the schema and `llms.txt` say "25+" / "over 25". `reena-kaur.html` keeps "more
-  than 25" so the site does not contradict itself (26 is still "more than 25"). If she
-  wants 26, change it sitewide in one pass, not page by page.
+- **25 or 26 years? Answered 25 Dec:** Reena wants "26 years" everywhere. Changed sitewide.
 - **Streaming and TV links.** Reena's biography says her songs are on the mainstream
   streaming platforms and that she has appeared on mainstream TV channels, but names
   neither. With the artist profile URLs (Spotify, Apple Music) they can go in the
